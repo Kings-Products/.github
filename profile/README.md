@@ -34,7 +34,8 @@ Open source tools anyone can install and use.
 <table>
     <tr>
         <td align="center" width="170">
-            <a href="https://github.com/Kings-Products/KingsCareer"><b>KingsCareer</b></a>
+            <a href="https://github.com/Kings-Products/KingsCareer"><img width="88" src="https://raw.githubusercontent.com/Kings-Products/KingsCareer/main/docs/assets/icon.svg" alt="KingsCareer icon"/></a>
+            <p><b>KingsCareer</b></p>
         </td>
         <td width="676">
             <p>Claude Code plugin that runs your job search: finds roles, applies to them, writes to recruiters and keeps the record. It calls you only where you are needed.</p>
