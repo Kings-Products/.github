@@ -9,7 +9,7 @@ Open source tools anyone can install and use.
             <p><b>Agents Atlas</b></p>
         </td>
         <td width="676">
-            <p>Generates a documentation site for your agent extensions: plugins, skills and agents. It also draws which skill calls which agent or script.</p>
+            <p>Builds the documentation of your agent extensions: plugins, skills and agents. It also draws which skill calls which agent or script.</p>
             <a href="https://kings-products.github.io/agents-atlas/"><img src="https://img.shields.io/badge/Documentation-8250df?logo=github&logoColor=white" alt="Documentation"/></a>
             <a href="https://pypi.org/project/agents-atlas/"><img src="https://img.shields.io/pypi/v/agents-atlas?label=PyPI&color=orange&logo=pypi&logoColor=white" alt="PyPI version"/></a>
         </td>
@@ -23,7 +23,7 @@ Open source tools anyone can install and use.
             <p><b>Actions Atlas</b></p>
         </td>
         <td width="676">
-            <p>Generates a documentation site from a GitHub Actions repository: its actions and reusable workflows. It also draws what a pull request changes in the workflows.</p>
+            <p>Builds the documentation of a GitHub Actions repository: its actions and reusable workflows. It also draws what a pull request changes in the workflows.</p>
             <a href="https://kings-products.github.io/actions-atlas/"><img src="https://img.shields.io/badge/Documentation-8250df?logo=github&logoColor=white" alt="Documentation"/></a>
             <a href="https://pypi.org/project/actions-atlas/"><img src="https://img.shields.io/pypi/v/actions-atlas?label=PyPI&color=orange&logo=pypi&logoColor=white" alt="PyPI version"/></a>
             <a href="https://kings-platform.github.io/KingsActions/"><img src="https://img.shields.io/badge/See_it_live-2ea44f?logo=githubactions&logoColor=white" alt="See it live"/></a>
