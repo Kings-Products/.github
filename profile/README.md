@@ -34,6 +34,20 @@ Open source tools anyone can install and use.
 <table>
     <tr>
         <td align="center" width="170">
+            <a href="https://github.com/Kings-Products/yaml2flow"><img width="88" src="https://raw.githubusercontent.com/Kings-Products/yaml2flow/main/docs/assets/favicon.svg" alt="yaml2flow icon"/></a>
+            <p><b>yaml2flow</b></p>
+        </td>
+        <td width="676">
+            <p>Turns a YAML file into a drawing of any process made of steps: an order, an approval, a morning routine, a release. It also draws maps of who relates to whom.</p>
+            <a href="https://kings-products.github.io/yaml2flow/"><img src="https://img.shields.io/badge/Documentation-8250df?logo=github&logoColor=white" alt="Documentation"/></a>
+            <a href="https://pypi.org/project/yaml2flow/"><img src="https://img.shields.io/pypi/v/yaml2flow?label=PyPI&color=orange&logo=pypi&logoColor=white" alt="PyPI version"/></a>
+        </td>
+    </tr>
+</table>
+
+<table>
+    <tr>
+        <td align="center" width="170">
             <a href="https://github.com/Kings-Products/KingsCareer"><img width="88" src="https://raw.githubusercontent.com/Kings-Products/KingsCareer/main/docs/assets/icon.svg" alt="KingsCareer icon"/></a>
             <p><b>KingsCareer</b></p>
         </td>
